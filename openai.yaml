@@ -1,0 +1,4 @@
+interface:
+  display_name: "灯具 外贸社媒"
+  short_description: "根据灯具照片或产品页生成五个平台的多语言推广文案、短视频脚本与场景图提示词"
+  default_prompt: "请用 $lighting-social-media 根据我提供的灯具资料制作英文五平台推广包，中文列出待确认信息。"
